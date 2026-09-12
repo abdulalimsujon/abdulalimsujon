@@ -62,9 +62,7 @@
 </p>
 
 ### GitHub Stats:
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdulalimsujon&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p> -->
+
 <div align="center">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=abdulalimsujon&show_icons=true&theme=react&hide_border=true" />
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abdulalimsujon&layout=compact&theme=react&hide_border=true" />
@@ -75,9 +73,6 @@
 </p>
 
 
-<!-- <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abdulalimsujon&theme=tokyonight&hide_border=true&layout=donut" alt="Most Used Languages" />
-</p> -->
 
 ### 📈 GitHub Activity Graph:
 <p align="center">
