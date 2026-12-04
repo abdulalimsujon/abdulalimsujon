@@ -59,7 +59,7 @@
   <img src="https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white" alt="Kafka" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=FF9900" alt="AWS" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS icon" width="28" height="28" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
 </p>
 
