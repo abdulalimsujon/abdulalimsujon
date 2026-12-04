@@ -1,86 +1,52 @@
-``
-![Image](image.png)
-
-<h1 align="center">Hi 👋, I'm Md Abdul Alim</h1>
-<h3 align="center">🚀 Passionate Full-Stack Developer | Lifelong Learner | Tech Enthusiast</h3>
-
+<h1 align="center">Hi, I'm Md Abdul Alim</h1>
+<p align="center"><strong>Backend Developer | Node.js · TypeScript · API Engineering</strong></p>
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;MongoDB+%7C+PostgreSQL+%7C+Prisma;Building+Modern+%26+Scalable+Web+Apps"
-    alt="Typing SVG"
-  />
+  <a href="https://abdulalimsujon-portfolio.netlify.app">Portfolio</a> ·
+  <a href="https://github.com/abdulalimsujon">GitHub</a> ·
+  <a href="https://bd.linkedin.com/in/md-abdul-alim-43ab02385">LinkedIn</a> ·
+  <a href="https://abdulalimsujon-portfolio.netlify.app/resume.pdf">Download my CV</a>
 </p>
 
-<p align="center">
-  <img src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" alt="developer cartoon" width="400"/>
-</p>
+## About me
 
----
+I'm a backend developer and Computer Science graduate who enjoys building dependable APIs and practical full-stack applications. I work primarily with Node.js, TypeScript, Express, NestJS, and database-driven systems, with experience across authentication, payments, and frontend integration.
 
-### 💡 About Me:
-- 🔥 Full-Stack Web Developer with expertise in **React, Next.js, Express, Mongoose, Prisma, PostgreSQL**
-- 💬 Ask me about **React, Next.js, Express, MongoDB, PostgreSQL**
-- 📩 Reach me at: **alimsujon12@gmail.com**
+- **Current role:** Backend Developer at Taghyeer Technologies (November 2025–present)
+- **Previous experience:** MERN Stack Developer at Softvence Agency
+- **Education:** BSc in Computer Science & Engineering, Daffodil International University (CGPA 3.52)
 
----
+## Skills
 
-### 🌍 Connect with Me:
-<p align="left">
-  <a href="https://www.facebook.com/su.jon.5220" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</p>
+- **Backend:** Node.js, TypeScript, Express.js, NestJS, REST APIs, OOP
+- **Data & messaging:** MongoDB, Mongoose, PostgreSQL, Prisma, Redis, Kafka, BullMQ
+- **Frontend:** React, Next.js, Redux, RTK Query, React Hook Form, Tailwind CSS, Ant Design, shadcn/ui
+- **Cloud & tools:** AWS, Docker, Stripe, Hostinger, Netlify, VS Code, Postman, Figma
 
----
+## Featured projects
 
-## 🛠️ Languages & Tools:
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-</p>
+### [Courier Service App](https://courier-snowy.vercel.app/)
+Role-based parcel management for administrators, merchants, and customers, with parcel tracking and status updates. Built with Next.js, NestJS, and PostgreSQL.
 
-### GitHub Stats:
+[Frontend repository](https://github.com/abdulalimsujon/courier-client) · [Backend repository](https://github.com/abdulalimsujon/courier-server)
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=abdulalimsujon&show_icons=true&theme=react&hide_border=true" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abdulalimsujon&layout=compact&theme=react&hide_border=true" />
-</div>
+### [Supple Restaurant Management](https://suplle-two.vercel.app/)
+Restaurant platform for menu setup, QR-code ordering, and dine-in/takeaway order management, with Stripe integration. Built with React, Express, and MongoDB.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulalimsujon&theme=radical" alt="GitHub Streak" />
-</p>
+[Frontend repository](https://github.com/abdulalimsujon/supple--fronted) · [Backend repository](https://github.com/abdulalimsujon/supple-server)
 
+### [Nexus: Token Management & Access Control](https://nexus-seven-lac.vercel.app/)
+Centralized token platform for plans and purchases, token issuance and verification, and partner-app access control. Built with React, Express, MongoDB, and Stripe.
 
+[GitHub repository](https://github.com/softvence-omega/Nexus)
 
-### 📈 GitHub Activity Graph:
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulalimsujon&theme=react-dark" alt="GitHub Activity Graph"/>
-</p>
+## Currently learning
 
----
+AWS DynamoDB, Lambda, and S3 · Docker and Kubernetes · Linux and networking · Git workflows · JavaScript Promise methods
 
-### 🧠 Fun Fact:
-> 🌈 I don't just build software—I build experiences. From idea to deployment, I love crafting elegant, performant, and scalable web applications.
-``
+## Recognition
+
+**Phitron Certificate of Recognition (2026)** — awarded for an outstanding result in Data Structures and Algorithms.
+
+## Contact
+
+Reach me at [alimsujon12@gmail.com](mailto:alimsujon12@gmail.com) or connect with me on [LinkedIn](https://bd.linkedin.com/in/md-abdul-alim-43ab02385).
