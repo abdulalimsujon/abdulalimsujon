@@ -90,10 +90,8 @@ AWS DynamoDB, Lambda & S3 · Docker & Kubernetes · Linux & networking · Git wo
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulalimsujon&theme=radical" alt="GitHub streak" />
 </p>
 
-### 📈 GitHub Activity Graph:
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulalimsujon&theme=react-dark" alt="GitHub activity graph" />
-</p>
+### 📈 GitHub Activity:
+View my contribution activity on [GitHub](https://github.com/abdulalimsujon).
 
 ---
 
