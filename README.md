@@ -19,7 +19,7 @@
   <img src="https://cdn.dribbble.com/users/1059583/screenshots/4171367/coding-freak.gif" alt="developer cartoon" width="400" />
 </p>
 
----
+
 
 ### 💡 About Me:
 - 🔥 Backend developer and Computer Science graduate who enjoys building dependable APIs and practical full-stack applications.
