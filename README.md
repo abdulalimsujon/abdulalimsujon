@@ -92,7 +92,9 @@ AWS DynamoDB, Lambda & S3 · Docker & Kubernetes · Linux & networking · Git wo
 </p>
 
 ### 📈 GitHub Activity:
-View my contribution activity on [GitHub](https://github.com/abdulalimsujon).
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulalimsujon&theme=react-dark" alt="GitHub activity graph" />
+</p>
 
 ---
 
