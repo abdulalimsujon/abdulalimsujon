@@ -93,7 +93,7 @@ AWS DynamoDB, Lambda & S3 · Docker & Kubernetes · Linux & networking · Git wo
 
 ### 📈 GitHub Activity:
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulalimsujon&theme=react-dark" alt="GitHub activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdulalimsujon&theme=github_dark" alt="GitHub activity graph" />
 </p>
 
 ---
